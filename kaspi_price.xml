@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-11-24 20:25" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-11-29 22:22" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -218,7 +218,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>89977</price>
+      <price>89970</price>
     </offer>
     <offer sku="137232397">
       <model>Очки DJI Goggles N3</model>
@@ -337,7 +337,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73840</price>
+      <price>73825</price>
     </offer>
     <offer sku="113244306">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -435,7 +435,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>53363</price>
+      <price>52512</price>
     </offer>
     <offer sku="CP.RN.00000397.02">
       <model>Видео-передатчик DJI SDR Transmission Combo</model>
@@ -491,7 +491,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>19987</price>
+      <price>19980</price>
     </offer>
     <offer sku="154322208">
       <model>DJI Osmo Action 1.5m Extension Rod Kit (селфи 1,5 м)</model>
@@ -526,7 +526,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>13987</price>
+      <price>13980</price>
     </offer>
     <offer sku="138720463">
       <model>DJI Osmo Action Mini Extension Rod</model>
@@ -575,7 +575,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>47987</price>
+      <price>47980</price>
     </offer>
     <offer sku="162174461">
       <model>Быстросъемный складной адаптер DJI Osmo Action 6/Nano</model>
@@ -603,7 +603,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>10591</price>
+      <price>10584</price>
     </offer>
     <offer sku="144327765">
       <model>Широкоугольный объектив для DJI Osmo Pocket 3</model>
@@ -615,9 +615,9 @@
     <offer sku="154402773">
       <model>Защита объектива DJI Osmo Action 6 Glass Lens Cover</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="5"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
       </availabilities>
-      <price>15716</price>
+      <price>15709</price>
     </offer>
     <offer sku="130602373">
       <model>Аккумулятор DJI Osmo Action 3/4/5/360</model>
@@ -631,7 +631,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>31993</price>
+      <price>27993</price>
     </offer>
     <offer sku="SDCFXPS-064G-A46">
       <model>Карта памяти SanDisk Extreme Pro CompactFlash 64 Gb 160 Mb/s</model>
@@ -645,7 +645,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>94599</price>
+      <price>94325</price>
     </offer>
     <offer sku="117020567">
       <model>Картридер Xcellon CR-P20</model>
@@ -827,7 +827,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>160000</price>
+      <price>146984</price>
     </offer>
     <offer sku="113510921">
       <model>Флеш накопитель SanDisk 128GB iXpand Flash Drive Luxe</model>
@@ -1149,19 +1149,19 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>24993</price>
+      <price>24986</price>
     </offer>
     <offer sku="165897868">
-      <model>DJI Osmo Mobile 8P AI с модулем отслеживания</model>
+      <model>DJI Osmo Mobile 8P AT с модулем отслеживания</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>111179</price>
+      <price>111171</price>
     </offer>
     <offer sku="150945701">
       <model>Бутыль 11,3 л</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="2"/>
+        <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
       <price>5950</price>
     </offer>
@@ -1233,7 +1233,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73840</price>
+      <price>73825</price>
     </offer>
     <offer sku="113244306_948880">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -1282,7 +1282,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>94599</price>
+      <price>94324</price>
     </offer>
     <offer sku="CR-P20">
       <model>Картридер Xcellon CR-P20</model>
@@ -1618,7 +1618,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>421803</price>
+      <price>419994</price>
     </offer>
     <offer sku="113425594">
       <model>Дрон DJI Mini 4 Pro (DJI RC-N2)</model>
@@ -1730,14 +1730,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>53973</price>
+      <price>53966</price>
     </offer>
     <offer sku="107962630">
       <model>Аккумулятор DJI Mini 4 Pro/Mini 3 Series Plus</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>54972</price>
+      <price>54965</price>
     </offer>
     <offer sku="102485590">
       <model>Аккумулятор DJI Mini 2/4K</model>
@@ -1786,7 +1786,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73972</price>
+      <price>73965</price>
     </offer>
     <offer sku="150194774">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -1938,7 +1938,7 @@
     <offer sku="154308961">
       <model>Защита объектива DJI Osmo Action 6 Glass Lens Cover</model>
       <availabilities>
-        <availability available="yes" storeId="PP1" stockCount="5"/>
+        <availability available="yes" storeId="PP1" stockCount="4"/>
       </availabilities>
       <price>15993</price>
     </offer>
