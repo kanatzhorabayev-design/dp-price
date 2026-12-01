@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-01 15:04" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-01 15:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -232,7 +232,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>89697</price>
+      <price>89690</price>
     </offer>
     <offer sku="137232397">
       <model>Очки DJI Goggles N3</model>
@@ -358,7 +358,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73240</price>
+      <price>73225</price>
     </offer>
     <offer sku="113244306">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -673,7 +673,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>94024</price>
+      <price>94017</price>
     </offer>
     <offer sku="117020567">
       <model>Картридер Xcellon CR-P20</model>
@@ -1184,7 +1184,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>110915</price>
+      <price>110907</price>
     </offer>
     <offer sku="150945701">
       <model>Бутыль 11,3 л</model>
@@ -1268,7 +1268,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73240</price>
+      <price>73225</price>
     </offer>
     <offer sku="113244306_948880">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -1317,7 +1317,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>94024</price>
+      <price>94017</price>
     </offer>
     <offer sku="CR-P20">
       <model>Картридер Xcellon CR-P20</model>
@@ -1765,7 +1765,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>53693</price>
+      <price>53686</price>
     </offer>
     <offer sku="107962630">
       <model>Аккумулятор DJI Mini 4 Pro/Mini 3 Series Plus</model>
@@ -1821,7 +1821,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73692</price>
+      <price>73685</price>
     </offer>
     <offer sku="150194774">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
