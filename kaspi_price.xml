@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-02 07:49" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-02 08:04" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -309,7 +309,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>84250</price>
+      <price>84249</price>
     </offer>
     <offer sku="149410114">
       <model>Фильтр DJI Mini 5 Pro (ND8/32/128)</model>
@@ -470,7 +470,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>51679</price>
+      <price>51674</price>
     </offer>
     <offer sku="CP.RN.00000397.02">
       <model>Видео-передатчик DJI SDR Transmission Combo</model>
@@ -687,7 +687,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>93897</price>
+      <price>93896</price>
     </offer>
     <offer sku="148317101">
       <model>Карта памяти SanDisk 480GB PRO-CINEMA CFexpress Type A</model>
@@ -1331,7 +1331,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>93897</price>
+      <price>93896</price>
     </offer>
     <offer sku="109102279_757553545">
       <model>Карта памяти SanDisk 256GB Extreme PRO CFexpress (B) 1700 Mb/s</model>
