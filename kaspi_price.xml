@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-06 21:49" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-06 22:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -92,7 +92,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>17136</price>
+      <price>17127</price>
     </offer>
     <offer sku="148974960">
       <model>Мобильный приемник DJI Mic Series</model>
@@ -694,7 +694,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>93121</price>
+      <price>93114</price>
     </offer>
     <offer sku="148317101">
       <model>Карта памяти SanDisk 480GB PRO-CINEMA CFexpress Type A</model>
@@ -1198,7 +1198,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>110059</price>
+      <price>110051</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
@@ -1345,7 +1345,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>93121</price>
+      <price>93114</price>
     </offer>
     <offer sku="109102279_757553545">
       <model>Карта памяти SanDisk 256GB Extreme PRO CFexpress (B) 1700 Mb/s</model>
@@ -2136,7 +2136,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69903</price>
+      <price>69894</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
