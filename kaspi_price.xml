@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-12 17:04" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-12 17:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -92,7 +92,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15961</price>
+      <price>15954</price>
     </offer>
     <offer sku="148974960">
       <model>Мобильный приемник DJI Mic Series</model>
@@ -197,7 +197,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>284855</price>
+      <price>284839</price>
     </offer>
     <offer sku="123490335">
       <model>Дрон DJI Neo (без пульта)</model>
@@ -680,7 +680,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>92095</price>
+      <price>92094</price>
     </offer>
     <offer sku="148317101">
       <model>Карта памяти SanDisk 480GB PRO-CINEMA CFexpress Type A</model>
@@ -1184,7 +1184,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>109148</price>
+      <price>109140</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
@@ -2108,7 +2108,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69698</price>
+      <price>69689</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
