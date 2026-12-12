@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-12 02:34" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-12 08:34" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -50,7 +50,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>37611</price>
+      <price>37604</price>
     </offer>
     <offer sku="804362474">
       <model>Микрофон DJI Mic 3 Compact 1-Person (1-TX + 1RX)</model>
@@ -197,7 +197,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>289961</price>
+      <price>289945</price>
     </offer>
     <offer sku="123490335">
       <model>Дрон DJI Neo (без пульта)</model>
@@ -232,7 +232,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>26321</price>
+      <price>26314</price>
     </offer>
     <offer sku="137232397">
       <model>Очки DJI Goggles N3</model>
@@ -260,7 +260,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>53635</price>
+      <price>53628</price>
     </offer>
     <offer sku="148884019">
       <model>Аккумулятор DJI Mini 2/4K</model>
@@ -351,14 +351,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73372</price>
+      <price>73357</price>
     </offer>
     <offer sku="113244306">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>17874</price>
+      <price>14993</price>
     </offer>
     <offer sku="165912087">
       <model>Пропеллеры DJI Neo (4 шт)</model>
@@ -393,7 +393,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>70000</price>
+      <price>52500</price>
     </offer>
     <offer sku="139758861">
       <model>Пропеллер DJI Mavic 4 Pro (2 шт)</model>
@@ -407,7 +407,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>7993</price>
+      <price>9000</price>
     </offer>
     <offer sku="151127376">
       <model>Пропеллеры DJI Flip (4 шт)</model>
@@ -456,7 +456,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>54483</price>
+      <price>54476</price>
     </offer>
     <offer sku="CP.RN.00000397.02">
       <model>Видео-передатчик DJI SDR Transmission Combo</model>
@@ -512,14 +512,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>17943</price>
+      <price>17936</price>
     </offer>
     <offer sku="154322208">
       <model>DJI Osmo Action 1.5m Extension Rod Kit (селфи 1,5 м)</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>29590</price>
+      <price>29583</price>
     </offer>
     <offer sku="137800545">
       <model>DJI Osmo Action 3.5mm Audio Adapter</model>
@@ -547,7 +547,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>13973</price>
+      <price>13966</price>
     </offer>
     <offer sku="138720463">
       <model>DJI Osmo Action Mini Extension Rod</model>
@@ -582,7 +582,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>18292</price>
+      <price>18285</price>
     </offer>
     <offer sku="154162932">
       <model>Кейс Pocket 3 (compact)</model>
@@ -596,7 +596,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>45943</price>
+      <price>45936</price>
     </offer>
     <offer sku="138720464">
       <model>Защита объектива DJI Osmo Action 5 Pro Glass Lens Cover</model>
@@ -617,7 +617,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>22993</price>
+      <price>20000</price>
     </offer>
     <offer sku="106930300">
       <model>DJI Osmo Action Helmet Chin Mount (для подбородка)</model>
@@ -631,7 +631,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>10354</price>
+      <price>10347</price>
     </offer>
     <offer sku="144327765">
       <model>Широкоугольный объектив для DJI Osmo Pocket 3</model>
@@ -659,7 +659,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>31993</price>
+      <price>23995</price>
     </offer>
     <offer sku="117020567">
       <model>Картридер Xcellon CR-P20</model>
@@ -680,7 +680,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>92176</price>
+      <price>92158</price>
     </offer>
     <offer sku="148317101">
       <model>Карта памяти SanDisk 480GB PRO-CINEMA CFexpress Type A</model>
@@ -1177,14 +1177,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>22949</price>
+      <price>22942</price>
     </offer>
     <offer sku="165897868">
       <model>DJI Osmo Mobile 8P AT с модулем отслеживания</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>109220</price>
+      <price>109212</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
@@ -1261,14 +1261,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73372</price>
+      <price>73357</price>
     </offer>
     <offer sku="113244306_948880">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>17874</price>
+      <price>14993</price>
     </offer>
     <offer sku="808431">
       <model>Рюкзак для DJI Mavic 2</model>
@@ -1317,7 +1317,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>92176</price>
+      <price>92158</price>
     </offer>
     <offer sku="109102279_757553545">
       <model>Карта памяти SanDisk 256GB Extreme PRO CFexpress (B) 1700 Mb/s</model>
@@ -1660,7 +1660,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>419622</price>
+      <price>419610</price>
     </offer>
     <offer sku="113425594">
       <model>Дрон DJI Mini 4 Pro (DJI RC-N2)</model>
@@ -1835,7 +1835,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>73946</price>
+      <price>73939</price>
     </offer>
     <offer sku="150194774">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -1919,7 +1919,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>12993</price>
+      <price>13994</price>
     </offer>
     <offer sku="106753540">
       <model>Пропеллеры DJI Mini 4 Pro/Mini 3 Pro (4 шт)</model>
@@ -2108,7 +2108,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69779</price>
+      <price>69770</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
