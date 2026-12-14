@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-14 11:04" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-14 11:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -50,7 +50,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>37646</price>
+      <price>37639</price>
     </offer>
     <offer sku="804362474">
       <model>Микрофон DJI Mic 3 Compact 1-Person (1-TX + 1RX)</model>
@@ -92,7 +92,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15649</price>
+      <price>15644</price>
     </offer>
     <offer sku="150702344">
       <model>DJI Mic адаптер (USB-C to Lightning)</model>
@@ -190,7 +190,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>284183</price>
+      <price>284167</price>
     </offer>
     <offer sku="123490335">
       <model>Дрон DJI Neo (без пульта)</model>
@@ -540,7 +540,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>13616</price>
+      <price>13609</price>
     </offer>
     <offer sku="138720463">
       <model>DJI Osmo Action Mini Extension Rod</model>
@@ -617,7 +617,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>10599</price>
+      <price>10592</price>
     </offer>
     <offer sku="144327765">
       <model>Широкоугольный объектив для DJI Osmo Pocket 3</model>
@@ -1170,7 +1170,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>99974</price>
+      <price>99966</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
@@ -2094,7 +2094,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69320</price>
+      <price>69311</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
