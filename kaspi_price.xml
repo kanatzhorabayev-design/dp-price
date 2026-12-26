@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-27 01:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-27 01:34" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -50,7 +50,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>36862</price>
+      <price>36855</price>
     </offer>
     <offer sku="804362474">
       <model>Микрофон DJI Mic 3 Compact 1-Person (1-TX + 1RX)</model>
@@ -358,7 +358,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>72253</price>
+      <price>72247</price>
     </offer>
     <offer sku="113244306">
       <model>Пропеллер DJI Air 3/3S (2 шт)</model>
@@ -519,7 +519,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>15542</price>
+      <price>15535</price>
     </offer>
     <offer sku="154322208">
       <model>DJI Osmo Action 1.5m Extension Rod Kit (селфи 1,5 м)</model>
@@ -554,7 +554,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>13581</price>
+      <price>13574</price>
     </offer>
     <offer sku="138720463">
       <model>DJI Osmo Action Mini Extension Rod</model>
@@ -603,7 +603,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>43528</price>
+      <price>43521</price>
     </offer>
     <offer sku="162174461">
       <model>Быстросъемный складной адаптер DJI Osmo Action 6/Nano</model>
@@ -631,7 +631,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>10361</price>
+      <price>10354</price>
     </offer>
     <offer sku="144327765">
       <model>Широкоугольный объектив для DJI Osmo Pocket 3</model>
@@ -2108,7 +2108,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69672</price>
+      <price>69663</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
