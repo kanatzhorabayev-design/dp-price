@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-26 06:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-26 06:34" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -92,14 +92,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15609</price>
+      <price>15602</price>
     </offer>
     <offer sku="143927820">
       <model>Адаптер DJI Mini (Type-C)</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15716</price>
+      <price>15708</price>
     </offer>
     <offer sku="150702344">
       <model>DJI Mic адаптер (USB-C to Lightning)</model>
@@ -505,7 +505,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>15675</price>
+      <price>15668</price>
     </offer>
     <offer sku="154322208">
       <model>DJI Osmo Action 1.5m Extension Rod Kit (селфи 1,5 м)</model>
@@ -589,7 +589,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>43661</price>
+      <price>43654</price>
     </offer>
     <offer sku="162174461">
       <model>Быстросъемный складной адаптер DJI Osmo Action 6/Nano</model>
