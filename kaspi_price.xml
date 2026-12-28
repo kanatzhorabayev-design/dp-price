@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-28 08:04" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-28 08:19" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -99,14 +99,14 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15253</price>
+      <price>15248</price>
     </offer>
     <offer sku="143927820">
       <model>Адаптер DJI Mini (Type-C)</model>
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>15314</price>
+      <price>15306</price>
     </offer>
     <offer sku="148974960">
       <model>Мобильный приемник DJI Mic Series</model>
@@ -211,7 +211,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>287913</price>
+      <price>287897</price>
     </offer>
     <offer sku="123490335">
       <model>Дрон DJI Neo (без пульта)</model>
@@ -246,7 +246,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>24410</price>
+      <price>24403</price>
     </offer>
     <offer sku="137232397">
       <model>Очки DJI Goggles N3</model>
@@ -295,7 +295,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>12856</price>
+      <price>12840</price>
     </offer>
     <offer sku="108682389">
       <model>Кабель для пульта DJI RC-N (разъем Lightning)</model>
@@ -449,7 +449,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>10865</price>
+      <price>10849</price>
     </offer>
     <offer sku="137927660">
       <model>Пропеллеры DJI Mini 4 Pro/Mini 3 Pro (4 шт)</model>
@@ -554,7 +554,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>13364</price>
+      <price>13357</price>
     </offer>
     <offer sku="138720463">
       <model>DJI Osmo Action Mini Extension Rod</model>
@@ -631,7 +631,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>10144</price>
+      <price>10137</price>
     </offer>
     <offer sku="144327765">
       <model>Широкоугольный объектив для DJI Osmo Pocket 3</model>
@@ -1163,7 +1163,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>20324</price>
+      <price>20317</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
