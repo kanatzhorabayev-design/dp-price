@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2027-01-02 03:48" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2027-01-02 04:18" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>DIGITAL-PRO</company>
   <merchantid>16037339</merchantid>
   <offers>
@@ -50,7 +50,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>35795</price>
+      <price>35789</price>
     </offer>
     <offer sku="804362474">
       <model>Микрофон DJI Mic 3 Compact 1-Person (1-TX + 1RX)</model>
@@ -204,7 +204,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>286105</price>
+      <price>286089</price>
     </offer>
     <offer sku="123490335">
       <model>Дрон DJI Neo (без пульта)</model>
@@ -288,7 +288,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="2"/>
       </availabilities>
-      <price>11048</price>
+      <price>11032</price>
     </offer>
     <offer sku="108682389">
       <model>Кабель для пульта DJI RC-N (разъем Lightning)</model>
@@ -442,7 +442,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>12065</price>
+      <price>12049</price>
     </offer>
     <offer sku="137927660">
       <model>Пропеллеры DJI Mini 4 Pro/Mini 3 Pro (4 шт)</model>
@@ -1142,7 +1142,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="3"/>
       </availabilities>
-      <price>19540</price>
+      <price>19533</price>
     </offer>
     <offer sku="190284250">
       <model>Зарядное устройство для DJI Ronin</model>
@@ -2066,7 +2066,7 @@
       <availabilities>
         <availability available="yes" storeId="PP1" stockCount="1"/>
       </availabilities>
-      <price>69375</price>
+      <price>69366</price>
     </offer>
     <offer sku="134711793">
       <model>Карта памяти SanDisk 64 Gb Extreme PRO UHS-II SDXC 300 Mb/s</model>
